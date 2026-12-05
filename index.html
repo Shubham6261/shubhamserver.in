@@ -9,6 +9,13 @@
 <meta property="og:description" content="C#/.NET microservices, Apache Kafka, Redis, SQL Server, MongoDB. 4+ years at 42Gears building SureMDM.">
 <meta property="og:url" content="https://shubhamserver.in/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://shubhamserver.in/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shubham Sharma · Backend Engineer">
+<meta name="twitter:image" content="https://shubhamserver.in/og.png">
+<meta name="theme-color" content="#f4f1ea">
 <link rel="canonical" href="https://shubhamserver.in/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23111'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='%23ffb627' font-family='monospace' font-weight='700'>S</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -106,10 +113,41 @@ section{padding:56px 0}
 footer{padding:30px 0 50px;font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
+/* open-to-work banner */
+.otw{background:var(--ink);color:var(--paper);font-family:"JetBrains Mono",monospace;font-size:13px;border-bottom:var(--line)}
+.otw .wrap{display:flex;align-items:center;justify-content:center;gap:10px;min-height:38px;flex-wrap:wrap;text-align:center;padding-top:6px;padding-bottom:6px}
+.otw b{color:var(--accent)}
+.otw a{color:var(--accent);font-weight:600}
+
+/* mobile menu */
+.menu-btn{display:none;background:var(--paper);border:var(--line);border-radius:8px;padding:6px 12px;font:600 14px "JetBrains Mono",monospace;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+
+/* timeline */
+.timeline{margin-top:26px;padding:24px 26px}
+.timeline h3{font-size:19px;margin-bottom:18px}
+.tl{list-style:none;position:relative;margin-left:8px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;border-left:2.5px dashed var(--ink)}
+.tl li{position:relative;padding:0 0 20px 34px}
+.tl li:last-child{padding-bottom:0}
+.tl li:before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:var(--line);border-radius:50%;background:var(--paper)}
+.tl li.now:before{background:var(--accent)}
+.tl .when{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--muted)}
+.tl .what{font-weight:700;font-size:17px}
+.tl .now-tag{display:inline-block;margin-left:6px;font:600 11px "JetBrains Mono",monospace;background:var(--accent);border:2px solid var(--ink);border-radius:999px;padding:0 8px;vertical-align:middle}
+
+/* looking-for chips */
+.looking{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.looking span{border:2px solid var(--paper);border-radius:999px;padding:4px 12px;font:500 13px "JetBrains Mono",monospace;color:var(--paper)}
+
 @media (max-width:860px){
   .stats{grid-template-columns:repeat(2,1fr)}
   .grid,.skills,.edu{grid-template-columns:1fr}
-  nav ul{display:none}
+  .menu-btn{display:inline-block}
+  nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:var(--line);padding:10px 22px 16px;gap:4px}
+  nav.open ul{display:flex}
+  nav ul a{display:block;font-size:16px;padding:10px 12px}
+  .hero{padding-top:40px}
+  .stat b{font-size:28px}
   .contact{padding:28px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -118,10 +156,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<nav>
+<div class="otw" role="note">
+  <div class="wrap"><span>● <b>Open to work</b> · SDE-2 / Backend / .NET roles · any location · joins within 15 days</span><a href="#contact">Get in touch →</a></div>
+</div>
+
+<nav id="nav">
   <div class="wrap">
     <a class="logo" href="#top"><span class="mono">S</span>Shubham Sharma</a>
-    <ul>
+    <button class="menu-btn" aria-controls="menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close ✕':'Menu ☰'">Menu ☰</button>
+    <ul id="menu" onclick="if(event.target.tagName==='A'){var n=document.getElementById('nav');n.classList.remove('open');var b=n.querySelector('.menu-btn');b.setAttribute('aria-expanded','false');b.textContent='Menu ☰'}">
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -177,6 +220,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <li>Delivered <b>30+ MDM features</b> (remote control, policy enforcement, location tracking, compliance) that contributed to a <b>15% increase</b> in customer satisfaction.</li>
       </ul>
     </article>
+    <div class="card timeline">
+      <h3>Career path at 42Gears</h3>
+      <ol class="tl">
+        <li class="now"><div class="when">Apr 2026 – Present</div><div class="what">Software Development Engineer 2 <span class="now-tag">NOW</span></div><div>Promoted to SDE 2. Working on SureMDM backend microservices, Certificate-Based Authentication (SureMDM CA) and Apple device-management features.</div></li>
+        <li><div class="when">Jul 2022 – Mar 2026</div><div class="what">Software Development Engineer</div><div>Built and scaled C#/.NET microservices, Kafka messaging, Redis caching and SQL Server / MongoDB data layers for SureMDM.</div></li>
+        <li><div class="when">Jan 2022 – Jun 2022</div><div class="what">Software Development Internship</div><div>6-month internship that led to a full-time offer.</div></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -263,7 +314,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="contact">
       <span class="kicker" style="color:#bbb">05 // let's talk</span>
       <h2>Hiring a backend engineer?</h2>
-      <p>I'm open to SDE-2 / Senior Backend / .NET roles at product companies, in Bengaluru, remote, or anywhere else. I reply to every message.</p>
+      <p>I'm open to SDE-2 / Senior Backend / .NET roles at product companies, in Bengaluru, remote, or anywhere else, and can join within 15 days. I reply to every message.</p>
+      <div class="looking"><span>SDE-2</span><span>Senior Backend Engineer</span><span>.NET / C#</span><span>Distributed systems</span><span>Remote · Hybrid · On-site</span><span>Any location</span></div>
       <div class="cta">
         <a class="btn primary" href="mailto:shubham6261.off@gmail.com?subject=Opportunity%20for%20Shubham">shubham6261.off@gmail.com</a>
         <a class="btn" href="https://www.linkedin.com/in/shubham-sharma-36a617209" target="_blank" rel="noopener">LinkedIn ↗</a>

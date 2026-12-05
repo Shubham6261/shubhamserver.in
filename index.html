@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubham Sharma · Backend Engineer (C#/.NET, Microservices, Kafka)</title>
+<meta name="description" content="Shubham Sharma: Software Development Engineer 2 at 42Gears. 4+ years building scalable C#/.NET microservices, Kafka event-driven systems, SQL Server and MongoDB. Bengaluru / Remote.">
+<meta property="og:title" content="Shubham Sharma · Backend Engineer">
+<meta property="og:description" content="C#/.NET microservices, Apache Kafka, Redis, SQL Server, MongoDB. 4+ years at 42Gears building SureMDM.">
+<meta property="og:url" content="https://shubhamserver.in/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shubhamserver.in/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23111'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='%23ffb627' font-family='monospace' font-weight='700'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f1ea; --paper:#fffdf8; --ink:#111; --muted:#4a4a4a;
+  --accent:#ffb627; --accent2:#3d5afe; --line:2.5px solid var(--ink);
+  --shadow:5px 5px 0 var(--ink); --radius:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.55;font-size:17px}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--accent);padding:8px;border:var(--line)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.logo{font-weight:700;text-decoration:none;font-size:19px}
+.logo span{background:var(--accent);border:var(--line);padding:1px 7px;border-radius:6px;margin-right:6px}
+nav ul{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-size:14px;padding:6px 10px;border:2px solid transparent;border-radius:8px;font-family:"JetBrains Mono",monospace}
+nav ul a:hover{border-color:var(--ink);background:var(--paper)}
+
+/* buttons/cards */
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;border:var(--line);border-radius:var(--radius);padding:12px 18px;background:var(--paper);box-shadow:var(--shadow);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.btn.primary{background:var(--accent)}
+.card{background:var(--paper);border:var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.tag{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:12.5px;border:2px solid var(--ink);border-radius:999px;padding:2px 10px;background:var(--paper);margin:3px 4px 3px 0}
+.kicker{font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+/* hero */
+.hero{padding:64px 0 40px}
+.status{display:inline-flex;align-items:center;gap:8px;border:var(--line);border-radius:999px;padding:6px 14px;background:var(--paper);font-size:13px;font-family:"JetBrains Mono",monospace}
+.dot{width:10px;height:10px;border-radius:50%;background:#22c55e;border:2px solid var(--ink);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero h1{font-size:clamp(40px,6.4vw,78px);line-height:1.02;margin:22px 0 18px;letter-spacing:-.02em}
+.hero h1 mark{background:var(--accent);padding:0 8px;border:var(--line);border-radius:10px;box-shadow:var(--shadow);display:inline-block;transform:rotate(-1deg)}
+.hero p.lead{font-size:20px;max-width:760px;color:#222}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 8px}
+.stack{margin-top:20px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:36px 0 10px}
+.stat{padding:18px}
+.stat b{display:block;font-size:34px;line-height:1.1}
+.stat span{font-size:14px;color:var(--muted)}
+
+/* sections */
+section{padding:56px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.01em}
+
+/* experience */
+.job{padding:26px}
+.job-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.job h3{font-size:22px}
+.job .meta{font-family:"JetBrains Mono",monospace;font-size:14px;color:var(--muted)}
+.job ul{margin:16px 0 0 20px}
+.job li{margin:7px 0}
+.job li b{background:linear-gradient(transparent 60%,#ffe08a 60%)}
+
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.proj{padding:22px;display:flex;flex-direction:column;gap:10px}
+.proj .label{font-family:"JetBrains Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.06em;background:var(--ink);color:var(--paper);align-self:flex-start;padding:3px 9px;border-radius:6px}
+.proj h3{font-size:21px;line-height:1.25}
+.proj p{color:#262626}
+.proj .links{margin-top:auto;padding-top:6px}
+.proj .links a{font-weight:700}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill{padding:22px}
+.skill h3{font-size:17px;margin-bottom:10px;display:flex;gap:8px;align-items:center}
+.skill h3 i{font-style:normal;width:26px;height:26px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:6px;background:var(--accent);font-size:13px}
+
+/* education */
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.edu .card{padding:22px}
+.edu h3{font-size:19px}
+
+/* contact */
+.contact{background:var(--ink);color:var(--paper);border-radius:16px;padding:42px;border:var(--line);box-shadow:8px 8px 0 var(--accent)}
+.contact h2{font-size:clamp(28px,4vw,44px);margin-bottom:10px}
+.contact p{color:#ddd;max-width:680px}
+.contact .btn{color:var(--ink)}
+.contact .cta{margin-top:24px}
+
+footer{padding:30px 0 50px;font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid,.skills,.edu{grid-template-columns:1fr}
+  nav ul{display:none}
+  .contact{padding:28px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mono">S</span>Shubham Sharma</a>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="status"><span class="dot"></span>OPEN TO BACKEND / SDE-2 ROLES · BENGALURU · REMOTE · ANY LOCATION</span>
+    <h1>Backend systems<br>that <mark>scale.</mark></h1>
+    <p class="lead">I'm Shubham, a <b>Software Development Engineer 2 at 42Gears</b> with 4+ years building C#/.NET microservices, Kafka event-driven pipelines and high-performance APIs behind <b>SureMDM</b>, an enterprise device-management platform managing 100,000+ devices.</p>
+    <div class="cta">
+      <a class="btn primary" href="#experience">View my work ↓</a>
+      <a class="btn" href="mailto:shubham6261.off@gmail.com?subject=Opportunity%20for%20Shubham">Contact me ✉</a>
+      <a class="btn" href="https://www.linkedin.com/in/shubham-sharma-36a617209" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="stack">
+      <span class="tag">C#</span><span class="tag">.NET</span><span class="tag">ASP.NET MVC</span><span class="tag">Microservices</span><span class="tag">Apache Kafka</span><span class="tag">Redis</span><span class="tag">SQL Server</span><span class="tag">MongoDB</span><span class="tag">TypeScript</span><span class="tag">Angular</span><span class="tag">Docker</span>
+    </div>
+    <div class="stats">
+      <div class="card stat"><b>4+ yrs</b><span>shipping backend software at 42Gears</span></div>
+      <div class="card stat"><b>50+</b><span>microservices built &amp; maintained</span></div>
+      <div class="card stat"><b>100K+</b><span>enterprise devices managed</span></div>
+      <div class="card stat"><b>60%</b><span>lower CPU usage after Redis caching</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head"><h2>Experience</h2><span class="kicker">01 // where I work</span></div>
+    <article class="card job">
+      <div class="job-top">
+        <div>
+          <h3>Software Development Engineer 2</h3>
+          <div><a href="https://www.42gears.com/" target="_blank" rel="noopener"><b>42Gears Mobility Systems Pvt Ltd</b></a> · Bengaluru, India</div>
+        </div>
+        <div class="meta">Jul 2022 – Present</div>
+      </div>
+      <ul>
+        <li>Engineered core backend infrastructure for <b>SureMDM</b>, the enterprise device-management platform IT teams use to secure, monitor and remotely manage business devices.</li>
+        <li>Architected and maintained scalable backend microservices in <b>C#/.NET</b> (MVC), part of <b>50+ microservices</b> managing <b>100,000+ enterprise devices</b>.</li>
+        <li>Designed and optimized dozens of <b>RESTful APIs</b>; used <b>Apache Kafka</b> for asynchronous, event-driven messaging across high-volume data streams.</li>
+        <li>Worked extensively with <b>100+ SQL Server tables</b> and <b>50+ MongoDB collections</b> for storage, retrieval and schema design.</li>
+        <li>Implemented <b>Redis caching</b>, cutting CPU usage by <b>60%</b> and reducing redundant database queries.</li>
+        <li>Migrated legacy JavaScript to <b>TypeScript/Angular</b>, improving UI responsiveness by <b>40%</b>.</li>
+        <li>Built <b>SureMDM CA</b>, a cross-platform Certificate Authority using BouncyCastle for Certificate-Based Authentication, integrated with <b>Microsoft Entra ID</b> across Android, iOS and macOS.</li>
+        <li>Delivered <b>30+ MDM features</b> (remote control, policy enforcement, location tracking, compliance) that contributed to a <b>15% increase</b> in customer satisfaction.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head"><h2>Selected work</h2><span class="kicker">02 // what I've built</span></div>
+    <div class="grid">
+      <article class="card proj">
+        <span class="label">Security · PKI</span>
+        <h3>SureMDM CA: Certificate Authority &amp; CBA</h3>
+        <p>Cross-platform Certificate Authority generating Root, Intermediate and Client certificates for Certificate-Based Authentication, with automated renewal, wildcard support and Microsoft Entra ID integration.</p>
+        <div><span class="tag">C#</span><span class="tag">BouncyCastle</span><span class="tag">Entra ID</span><span class="tag">PKI</span></div>
+      </article>
+      <article class="card proj">
+        <span class="label">Distributed systems</span>
+        <h3>SureMDM Core Microservices &amp; Event-Driven Architecture</h3>
+        <p>Scalable C#/.NET microservices managing 100,000+ devices, with dozens of REST APIs and Kafka-based asynchronous messaging over SQL Server and MongoDB data.</p>
+        <div><span class="tag">.NET</span><span class="tag">Kafka</span><span class="tag">SQL Server</span><span class="tag">MongoDB</span></div>
+      </article>
+      <article class="card proj">
+        <span class="label">Apple device management</span>
+        <h3>SureMDM AppStore for iOS &amp; macOS</h3>
+        <p>Enterprise AppStore for remote distribution and lifecycle management of VPP, DMG, PKG and App Store apps, with Declarative Device Management (DDM) for responsive status tracking.</p>
+        <div><span class="tag">DDM</span><span class="tag">Apple VPP</span><span class="tag">REST APIs</span></div>
+        <div class="links"><a href="https://www.42gears.com/products/mobile-device-management/" target="_blank" rel="noopener">Product ↗</a></div>
+      </article>
+      <article class="card proj">
+        <span class="label">Performance</span>
+        <h3>Redis Caching &amp; Angular Modernization</h3>
+        <p>Redis caching across critical read paths (60% lower CPU) and migration of legacy JavaScript to modular TypeScript/Angular (40% faster UI).</p>
+        <div><span class="tag">Redis</span><span class="tag">TypeScript</span><span class="tag">Angular</span></div>
+      </article>
+      <article class="card proj">
+        <span class="label">AI integration</span>
+        <h3>AI-Powered Customer Support Chatbot</h3>
+        <p>Backend integration with ChatGPT/OpenAI APIs to give enterprise customers contextual support and troubleshooting help, improving product adoption.</p>
+        <div><span class="tag">OpenAI API</span><span class="tag">.NET</span></div>
+      </article>
+      <article class="card proj">
+        <span class="label">Open source</span>
+        <h3>CSharp-DSA</h3>
+        <p>Implementations of data structures, algorithms, concurrency patterns and distributed-system concepts in modern C# and .NET.</p>
+        <div><span class="tag">C#</span><span class="tag">DSA</span><span class="tag">Concurrency</span></div>
+        <div class="links"><a href="https://github.com/Shubham6261/CSharp-DSA" target="_blank" rel="noopener">Source on GitHub ↗</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head"><h2>Skills</h2><span class="kicker">03 // toolbox</span></div>
+    <div class="skills">
+      <div class="card skill"><h3><i>λ</i>Languages</h3><span class="tag">C#</span><span class="tag">.NET</span><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">SQL</span></div>
+      <div class="card skill"><h3><i>⚙</i>Backend &amp; Architecture</h3><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">ASP.NET MVC</span><span class="tag">Event-Driven</span><span class="tag">Distributed Systems</span><span class="tag">Apache Kafka</span><span class="tag">Redis</span></div>
+      <div class="card skill"><h3><i>▦</i>Databases</h3><span class="tag">SQL Server</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">Schema Design</span><span class="tag">Query Tuning</span></div>
+      <div class="card skill"><h3><i>☁</i>Cloud &amp; DevOps</h3><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Docker</span><span class="tag">GitLab CI/CD</span><span class="tag">Git</span><span class="tag">Grafana</span><span class="tag">Loki</span><span class="tag">Jira</span></div>
+      <div class="card skill"><h3><i>🔒</i>Security &amp; Device Mgmt</h3><span class="tag">Certificate Authority</span><span class="tag">CBA</span><span class="tag">BouncyCastle</span><span class="tag">Microsoft Entra ID</span><span class="tag">Apple DDM</span><span class="tag">Apple VPP</span></div>
+      <div class="card skill"><h3><i>✦</i>Frontend &amp; AI</h3><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">OpenAI / ChatGPT APIs</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head"><h2>Education &amp; coding</h2><span class="kicker">04 // foundations</span></div>
+    <div class="edu">
+      <div class="card">
+        <span class="kicker">2018 – 2022</span>
+        <h3>B.Tech, Computer Science</h3>
+        <p>Vellore Institute of Technology (VIT), Tamil Nadu · CGPA 8.75</p>
+      </div>
+      <div class="card">
+        <span class="kicker">Problem solving</span>
+        <h3>Data Structures &amp; Algorithms</h3>
+        <p>Regular practice on LeetCode and in C#. <a href="https://leetcode.com/u/shubham6261/" target="_blank" rel="noopener"><b>LeetCode profile ↗</b></a> · <a href="https://github.com/Shubham6261" target="_blank" rel="noopener"><b>GitHub ↗</b></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <span class="kicker" style="color:#bbb">05 // let's talk</span>
+      <h2>Hiring a backend engineer?</h2>
+      <p>I'm open to SDE-2 / Senior Backend / .NET roles at product companies, in Bengaluru, remote, or anywhere else. I reply to every message.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:shubham6261.off@gmail.com?subject=Opportunity%20for%20Shubham">shubham6261.off@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/shubham-sharma-36a617209" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/Shubham6261" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Shubham Sharma · Bengaluru, India</span>
+    <span>shubhamserver.in</span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

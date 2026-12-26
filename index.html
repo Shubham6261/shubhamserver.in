@@ -194,6 +194,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <a class="btn" href="mailto:shubham6261.off@gmail.com?subject=Opportunity%20for%20Shubham">Contact me ✉</a>
       <a class="btn" href="Shubham_Sharma_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
       <a class="btn" href="https://www.linkedin.com/in/shubham-sharma-36a617209" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/Shubham6261" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
     <div class="stack">
       <span class="tag">C#</span><span class="tag">.NET 8/10</span><span class="tag">ASP.NET Core</span><span class="tag">ASP.NET MVC</span><span class="tag">Microservices</span><span class="tag">Apache Kafka</span><span class="tag">Redis</span><span class="tag">SQL Server</span><span class="tag">MongoDB</span><span class="tag">TypeScript</span><span class="tag">Angular</span><span class="tag">Docker</span><span class="tag">Kubernetes</span>
@@ -222,17 +223,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="meta">Jul 2022 – Present</div>
       </div>
       <ul>
-        <li>Engineered core backend infrastructure for <b>SureMDM</b>; acting team lead for a team of <b>5 engineers</b> in the lead's absence, reviewing code and mentoring junior engineers.</li>
+        <li>Engineered core <b>C#/.NET</b> backend infrastructure for <b>SureMDM</b>; reviewed code and mentored junior engineers in a team of <b>5</b>.</li>
         <li>Worked on a platform of <b>50+ C#/.NET microservices</b> (ASP.NET Core/MVC) using <b>dependency injection</b> and <b>multithreading</b>; built several microservices from scratch for certificate operations, up-to-date device information and per-device installed-app inventory.</li>
-        <li>Designed and optimized dozens of <b>RESTful APIs</b> and <b>Kafka</b> event-driven messaging between microservices, working across <b>100+ SQL tables</b> and <b>50+ MongoDB collections</b>.</li>
-        <li>Shipped services through the team's <b>GitLab CI/CD</b> pipelines to <b>Kubernetes</b> clusters on <b>AWS</b>.</li>
+        <li>Designed and optimized dozens of <b>RESTful APIs</b> and <b>Kafka</b> event-driven messaging between microservices, working across <b>100+ SQL Server (RDBMS) tables</b> and <b>50+ MongoDB (NoSQL) collections</b>, with <b>stored procedures</b> and <b>SQL query optimization</b>.</li>
+        <li>Shipped services through the team's <b>GitLab CI/CD</b> pipelines to <b>Kubernetes</b> on <b>AWS</b>.</li>
         <li>Implemented <b>Redis caching</b>, reducing CPU usage by <b>60%</b> and improving response times by minimizing redundant database queries.</li>
         <li>Hardened platform security with <b>API rate limiting</b> and <b>CAPTCHA</b> on login and device-enrollment authentication, and shipped several security fixes following <b>secure coding</b> practices.</li>
-        <li>Delivered <b>100+ MDM features</b> end to end (.NET backend plus Angular/TypeScript), including remote control, policy enforcement, location tracking and compliance tracking, helping onboard <b>10+ new customers</b>; received the <b>Zing Award</b>.</li>
+        <li>Delivered <b>100+ MDM features</b> end to end (.NET backend plus Angular/TypeScript), including <b>Samsung Knox</b>, remote control, policy enforcement and compliance tracking; helped onboard <b>10+ customers</b> and received the <b>Zing Award</b>.</li>
         <li>Implemented <b>Virtual Scroll</b> in Angular for datasets exceeding <b>10,000 records</b>, improving UI rendering performance by <b>50%</b>.</li>
-        <li>Integrated <b>Declarative Device Management (DDM)</b> for Apple devices for quicker event detection as devices report status changes on their own, with robust error handling and detailed logging.</li>
+        <li>Integrated Apple <b>Declarative Device Management (DDM)</b> for quicker event detection, with robust error handling and logging.</li>
         <li>Contributed to a <b>legacy application modernization</b>, migrating the JavaScript frontend to <b>TypeScript/Angular</b> as a team; the effort improved maintainability and UI responsiveness by <b>40%</b>.</li>
-        <li>Refactored core backend code flows with <b>async/await</b> and <b>LINQ</b>, making key operations several times faster with fewer database calls; on-call production support and root-cause analysis with <b>Grafana</b> and <b>Loki</b>.</li>
+        <li>Refactored core backend code flows with <b>async/await</b> and <b>LINQ</b>, making key operations several times faster with fewer database calls; provided on-call production support, troubleshooting incidents and doing root-cause analysis with <b>Grafana</b> and <b>Loki</b>.</li>
       </ul>
     </article>
     <div class="card timeline">
@@ -251,9 +252,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="sec-head"><h2>Selected work</h2><span class="kicker">02 // what I've built</span></div>
     <div class="grid">
       <article class="card proj">
+        <span class="label">Personal project · Open source</span>
+        <h3>AuthService: Authentication Microservice</h3>
+        <p>Stateless identity service in .NET 10 with JWT access tokens, rotating refresh tokens, OAuth 2.0 (Google/GitHub sign-in, client credentials), MFA, RBAC and rate limiting, in Clean Architecture; transactional outbox with background retries, 3.4x faster token validation (BenchmarkDotNet), 279 xUnit tests with 94% line coverage.</p>
+        <div><span class="tag">.NET 10</span><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SQL Server</span><span class="tag">MongoDB</span><span class="tag">Redis</span></div>
+        <div class="links"><a href="https://github.com/Shubham6261/AuthService" target="_blank" rel="noopener">Source on GitHub ↗</a></div>
+      </article>
+      <article class="card proj">
         <span class="label">Security · PKI</span>
         <h3>SureMDM CA: Certificate Authority &amp; CBA</h3>
-        <p>In-house CA: Root CA, customer intermediate CAs and per-device X.509 certificates, with automated certificate renewal and wildcard support, powering Certificate-Based Authentication for Entra ID sign-in and Wi-Fi payloads on Android, iOS and macOS.</p>
+        <p>In-house CA: Root CA, customer intermediate CAs and per-device X.509 certificates, with automated certificate renewal and wildcard support, powering Certificate-Based Authentication for Entra ID sign-in and Wi-Fi payloads across managed devices.</p>
         <div><span class="tag">BouncyCastle (.NET)</span><span class="tag">X.509</span><span class="tag">PKI</span><span class="tag">Entra ID</span></div>
       </article>
       <article class="card proj">
@@ -263,36 +271,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div><span class="tag">.NET</span><span class="tag">Kafka</span><span class="tag">SQL Server</span><span class="tag">MongoDB</span></div>
       </article>
       <article class="card proj">
-        <span class="label">Apple device management</span>
-        <h3>SureMDM AppStore for iOS &amp; macOS</h3>
-        <p>Native app-store experience with app details, remote install/uninstall, updates and update notifications for VPP, App Store, .ipa, .pkg, .dmg and URL apps; .pkg/.dmg packages stored in AWS S3 with pre-signed URLs for secure upload and download.</p>
+        <span class="label">Device management</span>
+        <h3>SureMDM AppStore</h3>
+        <p>Native app-store experience with app details, remote install/uninstall, updates and update notifications for VPP, public store, enterprise and URL apps; app packages stored in AWS S3 with pre-signed URLs for secure upload and download.</p>
         <div><span class="tag">.NET</span><span class="tag">Apple VPP</span><span class="tag">AWS S3</span><span class="tag">Angular</span></div>
         <div class="links"><a href="https://www.42gears.com/products/mobile-device-management/" target="_blank" rel="noopener">Product ↗</a></div>
       </article>
       <article class="card proj">
-        <span class="label">Apple device management</span>
-        <h3>Shared Device Mode (iOS/iPadOS)</h3>
-        <p>Multiple users share one iPhone/iPad by signing in with SureMDM or Entra ID accounts; rules on user and device properties auto-assign a profile with restrictions and payloads, and logout locks the device in Single App Mode with only the SureMDM agent.</p>
+        <span class="label">Device management</span>
+        <h3>Shared Device Mode</h3>
+        <p>Multiple users share one device by signing in with SureMDM or Entra ID accounts; rules on user and device properties auto-assign a profile with restrictions and payloads, and logout locks the device in Single App Mode with only the SureMDM agent.</p>
         <div><span class="tag">.NET</span><span class="tag">Angular</span><span class="tag">Apple MDM</span><span class="tag">Entra ID</span></div>
-      </article>
-      <article class="card proj">
-        <span class="label">Android device management</span>
-        <h3>Samsung Knox Integration</h3>
-        <p>Implemented the Knox feature set for Android via Samsung's APIs, with access/refresh token authentication and lifecycle handling.</p>
-        <div><span class="tag">.NET</span><span class="tag">Samsung Knox APIs</span></div>
       </article>
       <article class="card proj">
         <span class="label">Performance</span>
         <h3>Redis Caching &amp; Angular Modernization</h3>
         <p>Redis caching across critical read paths (60% lower CPU) and contributions to a team migration of legacy JavaScript to modular TypeScript/Angular (40% faster UI).</p>
         <div><span class="tag">Redis</span><span class="tag">TypeScript</span><span class="tag">Angular</span></div>
-      </article>
-      <article class="card proj">
-        <span class="label">Open source</span>
-        <h3>CSharp-DSA</h3>
-        <p>Implementations of data structures, algorithms, concurrency patterns and distributed-system concepts in modern C# and .NET.</p>
-        <div><span class="tag">C#</span><span class="tag">DSA</span><span class="tag">Concurrency</span></div>
-        <div class="links"><a href="https://github.com/Shubham6261/CSharp-DSA" target="_blank" rel="noopener">Source on GitHub ↗</a></div>
       </article>
     </div>
   </div>
@@ -326,7 +321,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="card">
         <span class="kicker">Problem solving</span>
         <h3>Data Structures &amp; Algorithms</h3>
-        <p>Regular practice on LeetCode and in C#. <a href="https://leetcode.com/u/shubham6261/" target="_blank" rel="noopener"><b>LeetCode profile ↗</b></a> · <a href="https://github.com/Shubham6261" target="_blank" rel="noopener"><b>GitHub ↗</b></a></p>
+        <p>Regular practice in C#. <a href="https://github.com/Shubham6261" target="_blank" rel="noopener"><b>GitHub ↗</b></a></p>
       </div>
     </div>
   </div>
